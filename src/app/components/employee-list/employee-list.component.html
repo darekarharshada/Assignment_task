@@ -4,7 +4,7 @@
   type="text"
   placeholder="Search by Name"
   [(ngModel)]="searchText"
-  (input)="searchEmployee()"
+  (change)="searchEmployee()"
 />
 
 <button (click)="loadData()" >Load Data</button>

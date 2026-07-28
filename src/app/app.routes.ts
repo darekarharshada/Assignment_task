@@ -14,5 +14,9 @@ export const routes: Routes = [
    {
       path:'employee-list',
       loadComponent: () => import('./components/employee-list/employee-list.component').then(m => m.EmployeeListComponent)  
+   },
+   {
+      path:'file',
+      loadComponent: () => import('./file-system/file-system.component').then(m => m.FileSystemComponent)
    }
 ];

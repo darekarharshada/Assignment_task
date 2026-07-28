@@ -1,0 +1,18 @@
+<p>file-system works!</p>
+<input type="file"
+(change)="onFileSelected($event)"
+accept=".pdf,.doc,.docx,.xls,.xlsx">
+
+@if(errorMessage)
+{
+<div style="color:red">
+    {{errorMessage}}
+</div>
+}
+@else if(selectedFile && !errorMessage)
+{
+  <div style="color:green">
+   <p>File selected successfully!</p>
+</div>  
+}
+
