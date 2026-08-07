@@ -1,1 +1,13 @@
 <p>filter-employee works!</p>
+<h1>Filter Employee</h1>
+<button (click)="loadEmployees()">Load</button>
+<input type="text" placeholder="search by name" [(ngModel)]="searchTerm" (change)="searchEmp($event)" />
+<ul>
+    <li *ngFor="let employee of employees">
+        {{ employee.name }} 
+        </li>
+        </ul>
+
+
+
+

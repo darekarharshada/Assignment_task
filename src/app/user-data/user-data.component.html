@@ -1,0 +1,26 @@
+<p>user-data works!</p>
+<h3>user Data</h3>
+<label>Name:</label>
+<input type="text" [(ngModel)]="userData.name" (change)="searchByName()">
+
+<table>
+  <thead>
+    <tr>
+      <th>id</th>
+      <th>name</th>
+      <th>email</th>
+    </tr>
+  </thead>
+  <tbody>
+<!-- @for (user of userDataList; track: user.id){
+    <tr>
+    <tr *ngFor="let user of userDataList; trackBy: trackByUserId">
+      <td>{{ user.id }}</td>
+      <td>{{ user.name }}</td>
+      <td>{{ user.email }}</td>
+    </tr>
+ } -->
+
+  </tbody>
+</table>
+

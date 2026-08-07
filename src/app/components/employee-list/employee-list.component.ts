@@ -2,16 +2,16 @@ import { Component, inject, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { EmployeeService } from '../../services/employee.service';
 import { Employee } from '../../model/employee.model';
-
+import { HighlightDirective } from '../../directives/highlight.directive';
 @Component({
   selector: 'app-employee-list',
   standalone: true,
-  imports: [FormsModule],
+  imports: [FormsModule, HighlightDirective],
   templateUrl: './employee-list.component.html',
   styleUrl: './employee-list.component.scss'
 })
 export class EmployeeListComponent implements OnInit {
-
+title = 'Angular Interview';
 private employeeService  = inject(EmployeeService);
 
   employees: Employee[] = [];
